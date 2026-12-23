@@ -16,3 +16,8 @@ Observações:
 - O Momentos tem bainha vazada (ponto ajour), como aparece nas imagens.
 
 Imagens do mesmo dia em escala real (Kit Mauve, Garrafa, Queen, vídeos): pasta atualizacao-escala-2026-12-22/.
+
+## Tigelas Lyor (ref. 220016) — 22/12, modelo Nano Banana 2.1 (limite diário do Nano Banana 3 atingido)
+Medidas reais (diâmetro x altura): 9x4, 10,5x5,5, 13x6, 14x6,5, 17x8,5 cm (fonte: anúncios Lyor no Mercado Livre e Magazine Luiza).
+| tigelas-5-tamanhos-escala-xicara.jpg | 5 tigelas lado a lado com xícara de café (7 cm) como escala |
+| tigelas-preparo-salada.jpg | 3 tigelas com salada, tomatinhos e morangos, tampas ao lado |
